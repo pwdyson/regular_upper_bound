@@ -1,0 +1,3 @@
+Kt~vnv{v~^O? masks=1962 w14:11:16=UNKNOWN w15:11:16=UNKNOWN nodes=1000001,1000001 t=7.324
+K}~qz]vm}??@ masks=527 w14:11:16=PASS w15:11:16=PRUNE nodes=2305,18291 t=0.106
+Kk~vfft|_O@@ masks=651 w14:11:16=PASS w15:11:16=UNKNOWN nodes=16633,1000001 t=2.379

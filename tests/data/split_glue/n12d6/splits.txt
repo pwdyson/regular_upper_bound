@@ -1,0 +1,1 @@
+6 pool_6.g6 parents_6.txt 5 11
