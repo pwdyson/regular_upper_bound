@@ -2,7 +2,8 @@
 
 Programs, tests and small data for the paper
 
-> P. W. Dyson, *Upper bounds for Ramsey numbers for regular induced subgraphs of order six*.
+> P. W. Dyson, *Upper bounds for Ramsey numbers for regular induced subgraphs of order six*,
+> arXiv:2612.14762 (2026), https://arxiv.org/abs/2612.14762
 
 ## What the programs compute
 

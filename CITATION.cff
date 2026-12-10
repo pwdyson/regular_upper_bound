@@ -19,3 +19,10 @@ preferred-citation:
     - family-names: Dyson
       given-names: Paul W.
       orcid: "https://orcid.org/0009-0007-6325-3514"
+  year: 2026
+  doi: "10.48550/arXiv.2612.14762"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.14762"
+      description: "arXiv identifier"
+  url: "https://arxiv.org/abs/2612.14762"
